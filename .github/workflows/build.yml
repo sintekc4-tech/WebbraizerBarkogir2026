@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -o 'wipecoder-android*.zip'
+      - run: ls -la && unzip -o '*.zip'
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
